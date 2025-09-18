@@ -1,8 +1,8 @@
-public class Camel
+public class Sentance_to_CamelCase
 {
     public static String Cam(String str)
     {
-        if(str==null || str.isEmpty())
+        if(str==null || str.isEmpty() )
         {
             return " ";
         }
